@@ -1,0 +1,1127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>A.K.D. Dharma Raja Women's College</title>
+ <link rel="stylesheet" href="style.css"> 
+
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand-blue: #004080;
+      --brand-gold: #f5c518;
+      --muted: #6c757d;
+      --card-bg: #ffffff;
+    }
+
+    body{
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #f6f8fa;
+      color: #222;
+    }
+
+    /* TOP CONTACT BAR */
+    .top-contact {
+      background: var(--brand-blue);
+      color: #fff;
+      font-size: 14px;
+      padding: 6px 0;
+    }
+    .top-contact a { color: #fff; text-decoration: none; }
+    .top-contact a:hover { color: var(--brand-gold); text-decoration: underline; }
+
+    .top-contact .btn-apply {
+      background: var(--brand-gold);
+      color: var(--brand-blue);
+      border: none;
+      font-weight: 700;
+    }
+    .top-contact .btn-apply:hover {
+      background: #e6b814;
+      color: var(--brand-blue);
+    }
+
+    .top-contact .search-input{
+      max-width: 220px;
+    }
+
+    /* HEADER (logo + title) */
+.site-header {
+  background: #fff;
+  padding: 18px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.site-header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.site-logo img {
+  height: 84px;
+  width: auto;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.site-title {
+  color: var(--brand-blue);
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: 0.2px;
+  margin-top: 8px;
+}
+
+.site-subtitle {
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+}
+
+/* Mobile View Fix */
+@media (max-width: 768px) {
+  .site-header {
+    padding: 10px;
+  }
+
+  .site-logo img {
+    height: 60px; /* smaller for mobile */
+    width: auto;
+    display: block;
+    margin: 0 auto; /* center */
+  }
+
+@media (max-width: 668px) {
+  .site-title {
+    font-size: 0.75rem; /* smaller so it fits */
+    font-weight: bold;
+    white-space: nowrap; /* keep in one line */
+  }
+}
+  .site-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+}
+
+    /* NAVBAR */
+    .main-nav .navbar{
+      background: var(--brand-blue);
+    }
+    .main-nav .nav-link{
+      color: #fff !important;
+      font-weight: 600;
+      padding: 10px 14px;
+    }
+    .main-nav .nav-link:hover{
+      background: var(--brand-gold);
+      color: var(--brand-blue) !important;
+      border-radius: 6px;
+    }
+    /* Desktop: open dropdown on hover */
+    @media (min-width: 992px){
+      .main-nav .dropdown:hover .dropdown-menu{
+        display:block;
+        margin-top:0;
+        animation: fadeIn 220ms ease-in-out;
+      }
+    }
+
+    .dropdown-menu{
+      min-width: 200px;
+      border-radius: 6px;
+    }
+    .dropdown-item:hover{
+      background: var(--brand-blue);
+      color: #fff !important;
+    }
+
+    @keyframes fadeIn{
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* MARQUEE / NEWS */
+    .news-bar{
+      background: var(--brand-gold);
+      color: #003050;
+      padding: 8px 0;
+      font-weight: 700;
+    }
+    .news-bar a{ color:#003050; text-decoration: none; font-weight:700; }
+    .news-bar a:hover{ text-decoration: underline; }
+
+.info-section {
+  padding: 40px 0;
+  background-color: #003050;
+}
+
+.info-box {
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1.5rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  min-height: 180px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  background-color: transparent;
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.icon-circle i {
+  font-size: 32px;
+}
+
+.icon-circle::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  animation: pulse-ring 1.5s infinite;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@media (hover: hover) {
+  .info-box:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: white;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+
+  .info-box:hover .icon-circle {
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 15px 4px rgba(255, 255, 255, 0.6);
+    transform: scale(1.1);
+  }
+
+  .info-box:hover .icon-circle::after {
+    opacity: 1;
+  }
+}
+
+/* Responsive Icon Circle smaller on mobile */
+@media (max-width: 576px) {
+  .icon-circle {
+    width: 55px;
+    height: 55px;
+  }
+
+  .info-box {
+    padding: 1.2rem 0.8rem;
+    min-height: auto;
+  }
+
+  .info-box h6 {
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+  }
+
+  .info-box i {
+    font-size: 1.5rem;
+  }
+}
+
+h6{
+  color: var(--card-bg);
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  background-color: aliceblue;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.icon-circle i {
+  color: #004080;
+  font-size: 2rem;
+}
+
+.info-box {
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 12px;
+  padding: 20px 10px;
+  transition: 0.3s;
+}
+
+.info-box:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 15px rgba(255,255,255,0.3);
+}
+
+.info-box h6 {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Responsive - Mobile */
+@media (max-width: 576px) {
+  .icon-circle {
+    width: 60px;
+    height: 60px;
+  }
+  .icon-circle i {
+    font-size: 1.6rem;
+  }
+  .info-box h6 {
+    font-size: 0.95rem;
+  }
+  .info-box p {
+    font-size: 0.8rem;
+  }
+}
+
+ /* Login Buttons Common Style */
+.login-btn {
+    display: inline-block;
+    padding: 8px 18px;
+    margin: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #dbe9f2;
+    border: 2px solid gold;
+    border-radius: 25px;
+    text-decoration: none;
+    background: transparent;
+    transition: all 0.3s ease-in-out;
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Hover Effect */
+.login-btn:hover {
+    background: gold;
+    color: #003050;
+    transform: scale(1.05) translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+}
+
+/* Staff Button Specific */
+.staff-btn {
+    animation-delay: 0.2s;
+}
+
+/* Student Button Specific */
+.student-btn {
+    animation-delay: 0.4s;
+}
+
+/* Fade-in Up Animation */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+   /* Make carousel full width and centered */
+#carouselExampleIndicators {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* Carousel images - responsive heights for different screens */
+@media (min-width: 992px) {
+  /* Large screens: desktop, laptop */
+  #carouselExampleIndicators .carousel-item img {
+    height: 650px;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991px) {
+  /* Medium screens: tablets */
+  #carouselExampleIndicators .carousel-item img {
+    height: 450px;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+@media (max-width: 575px) {
+  /* Small screens: phones */
+  #carouselExampleIndicators .carousel-item img {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+/* Style carousel indicators for a neat look */
+.carousel-indicators button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin: 0 4px;
+  background-color: #888;
+}
+
+.carousel-indicators .active {
+  background-color: #444;
+}
+
+/* Optional: make prev/next arrows bigger on mobile */
+@media (max-width: 575px) {
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+.stats-section {
+  background: var(--brand-blue);
+  padding: 40px 0;
+}
+
+.stat-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.stat-box h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--brand-blue);
+}
+
+.stat-box p {
+  margin: 0;
+  font-weight: 500;
+}
+
+    /* small tweaks */
+    .btn-outline-gold{
+      color: var(--brand-blue);
+      border-color: var(--brand-gold);
+      background: transparent;
+    }
+    .btn-outline-gold:hover{
+      background: var(--brand-gold);
+      color: var(--brand-blue);
+    }
+
+    /* responsive spacing for top-right buttons on mobile */
+    @media (max-width:767px){
+      .top-contact .right-group{ margin-top:8px; }
+      .header-buttons .btn{ margin:3px 4px; }
+      .site-title{ font-size:1.05rem; }
+    }
+/* ===== News & Events Section Background ===== */
+.news-events-section {
+  background: #f0f4ff; /* Light blue shade */
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* ===== About Title Styling ===== */
+.about-title {
+  font-weight: 800;
+  font-family: 'Poppins', sans-serif;
+  color: #1a237e; /* Deep blue */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-underline {
+  width: 80px;
+  height: 4px;
+  background: #ff9800; /* Golden orange */
+  border-radius: 2px;
+  margin-bottom: 20px;
+}
+/* ===== News & Events Card ===== */
+.news-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+/* Title Bar */
+.news-title {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+/* News List */
+.news-list {
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+.news-item {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  animation: slideUp 9s linear infinite;
+  background: #fafafa;
+}
+
+.news-item:nth-child(even) {
+  background: #f5f5f5;
+}
+
+/* Links */
+.news-item a {
+  display: block;
+  color: #1a237e;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.news-item a:hover {
+  color: #ff9800;
+}
+
+/* Animation - Vertical Scroll */
+@keyframes slideUp {
+  0% { transform: translateY(0); }
+  33% { transform: translateY(-100%); }
+  66% { transform: translateY(-200%); }
+  100% { transform: translateY(0); }
+}
+
+/* Pause Animation on Hover */
+.news-list:hover .news-item {
+  animation-play-state: paused;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .news-list {
+    height: 150px;
+  }
+}
+
+.footer img {
+  max-width: 500px;
+  border-radius: 8px;
+  border: 2px solid #004080;
+  margin-top: 10px;
+}
+
+/* Optional: link hover color */
+.footer a.text-dark:hover {
+  color: #004080;
+  text-decoration: underline;
+}
+
+/* Map container - smaller size */
+.map-container {
+  position: relative;
+  width: 200px; /* reduced from 250px */
+  max-width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #004080;
+}
+
+/* Map image - smaller with scaling */
+.map-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  transition: transform 0.3s ease;
+  transform-origin: center center;
+  cursor: pointer;
+}
+
+/* Zoom icons */
+.map-zoom-icons {
+  position: absolute;
+  top: 6px; /* slightly closer */
+  right: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px; /* tighter spacing */
+  user-select: none;
+}
+
+.map-zoom-icons span {
+  background: rgba(0, 64, 128, 0.85);
+  color: white;
+  font-weight: bold;
+  font-size: 16px; /* slightly smaller icons */
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  border-radius: 4px;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Bold text inside footer */
+.footer p,
+.footer a {
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+  <!-- TOP CONTACT BAR -->
+  <div class="top-contact">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center py-1">
+      <div class="left d-flex gap-3 align-items-center">
+        <div><i class="fa fa-envelope me-1"></i><a href="mailto:akddr@yahoo.in"> akddr@yahoo.in</a></div>
+        <div class="d-none d-sm-inline">|</div>
+        <div><i class="fa fa-phone me-1"></i><a href="tel:+914563221717"> +91 - 4563 221717</a></div>
+      </div>
+
+      <div class="right d-flex align-items-center gap-2 right-group mt-2 mt-md-0">
+                <a href="results.html" class="btn btn-outline-gold me-2">View Results</a>
+
+        <a href="application.html" class="btn btn-sm btn-apply ms-1">Online Application</a>
+
+        <!-- Search -->
+<!-- Search -->
+<form class="d-flex ms-2" role="search" onsubmit="return siteSearch();">
+  <input id="siteSearchInput" class="form-control form-control-sm search-input" type="search" placeholder="Search site..." aria-label="Search">
+</form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- LOGO + TITLE -->
+  <header class="site-header">
+    <div class="container d-flex flex-column flex-md-row align-items-center gap-3">
+      <div class="site-logo">
+        <!-- change src to your logo file -->
+        <img src="static/logo.png" alt="College Logo" onerror="this.src='https://via.placeholder.com/120x84.png?text=Logo'">
+      </div>
+
+      <div class="ms-md-3">
+        <div class="site-title">A.K.D. DHARMA RAJA WOMEN’S COLLEGE, RAJAPALAIYAM</div>
+        <div class="site-subtitle">(Affiliated to Madurai Kamaraj University) <br> Rajapalayam - 626117, Tamilnadu</div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <div class="main-nav">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="#"></a>
+        <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+
+            <!-- ABOUT -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">ABOUT</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="institution.html">Our Institution</a></li>
+            <li><a class="dropdown-item" href="mission.html">Vision & Mission</a></li>
+            <li><a class="dropdown-item" href="secretary.html">Secretary</a></li>
+            <li><a class="dropdown-item" href="principal.html">Principal</a></li>
+            <li><a class="dropdown-item" href="academic.html">Academic Council</a></li>
+            <li><a class="dropdown-item" href="committee.html">Committee</a></li>
+            <li><a class="dropdown-item" href="magazine.html">Magazine</a></li>
+          </ul>
+        </li>
+
+        <!-- ACADEMIC -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">ACADEMIC</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="Department.html">Department</a></li>
+            <li><a class="dropdown-item" href="faculty.html">Faculty</a></li>
+            <li><a class="dropdown-item" href="administrative.html">Administrative</a></li>
+            <li><a class="dropdown-item" href="programmes.html">Programmes Offered</a></li>
+            <li><a class="dropdown-item" href="outcomes.html">Outcomes</a></li>
+          </ul>
+        </li>
+
+        <!-- STUDENT'S DESK -->
+<li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">STUDENT'S DESK</a>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="examinations.html">Examinations</a></li>
+    <li><a class="dropdown-item" href="scholarships.html">Scholarships</a></li>
+    <li><a class="dropdown-item" href="rank.html">Rank Holders</a></li>
+    <li><a class="dropdown-item" href="awards.html">Endowment Awards</a></li>
+    <li><a class="dropdown-item" href="conduct.html">Code of Conduct</a></li>
+    <li><a class="dropdown-item" href="forms.html">Forms</a></li>
+  </ul>
+</li>
+
+
+        <!-- IQAC -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">IQAC</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="About_iqac.html">About IQAC</a></li>
+            <li><a class="dropdown-item" href="organizational.html">Organizational Chart</a></li>
+            <li><a class="dropdown-item" href="naac.html">NAAC</a></li>
+          </ul>
+        </li>
+
+        <!-- ACTIVITIES & ALUMNI -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">ACTIVITIES & ALUMNI</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="events.html">Events</a></li>
+            <li><a class="dropdown-item" href="sports.html">Sports</a></li>
+            <li><a class="dropdown-item" href="gallery.html">Gallery</a></li>
+            <li><a class="dropdown-item" href="activities_extension.html">Extension Activities</a></li>
+            <li><a class="dropdown-item" href="icc.html">ICC</a></li>
+            <li><a class="dropdown-item" href="iic.html">IIC</a></li>
+          </ul>
+        </li>
+            <li class="nav-item"><a class="nav-link" href="contact.html" style="letter-spacing: 0.cqmax;">Contact</a></li>
+
+            <!-- Small-screen login buttons -->
+<a href="staff_login.html" class="login-btn staff-btn">
+    👩‍🏫 Staff Login
+</a>
+
+<a href="student_login.html" class="login-btn student-btn">
+    🎓 Student Login
+</a>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <!-- NEWS MARQUEE -->
+  <div class="news-bar">
+    <div class="container">
+      <marquee behavior="scroll" direction="left" scrollamount="6" onmouseover="this.stop();" onmouseout="this.start();">
+        📢 29-07-2025 — Orientation Programme for Freshers &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+        22-07-2025 — Interdepartmental Cultural Fest 2025 &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;
+        25-07-2025 — Best Women's College Award – District Level
+      </marquee>
+    </div>
+  </div>
+
+  <!-- Carousel Section -->
+<div id="carouselExampleIndicators" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="static/images/akddr2_VEdwC3b.jpg" class="d-block w-100" alt="Slide 1">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/slider2.JPG" class="d-block w-100" alt="Slide 2">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/cs_lab1.JPG" class="d-block w-100" alt="Slide 3">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/physics_lab3.JPG" class="d-block w-100" alt="Slide 4">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- ICON / INFO  -->
+<section class="info-section">
+  <div class="container">
+    <div class="row g-3">
+      
+      <div class="col-md-3 col-sm-6">
+        <a href="college-video.html" class="text-decoration-none">
+          <div class="info-box">
+            <div class="icon-circle">
+              <i class="fa fa-video"></i>
+            </div>
+            <h6>College Video</h6>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <a href="graduation.html" class="text-decoration-none">
+          <div class="info-box">
+            <div class="icon-circle">
+              <i class="fa fa-mortar-board"></i>
+            </div>
+            <h6>Graduation</h6>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <a href="placement.html" class="text-decoration-none">
+          <div class="info-box">
+            <div class="icon-circle">
+              <i class="fa fa-briefcase"></i>
+            </div>
+            <h6>Placement Cell</h6>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <a href="extension-activities.html" class="text-decoration-none">
+          <div class="info-box">
+            <div class="icon-circle">
+              <i class="fa fa-hands-helping"></i>
+            </div>
+            <h6>Extension Activities</h6>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT + NEWS -->
+<section class="container my-5">
+  <div class="row g-4 align-items-stretch">
+    
+    <!-- About -->
+    <div class="col-lg-7">
+      <h3 class="about-title">About Our College</h3>
+      <div class="about-underline"></div>
+      <p class="about-text" style="font-weight: bold;">
+        <strong>A.K.D. Dharma Raja Women's College</strong> is a renowned Arts & Science institution in Southern India and is affiliated to Madurai Kamaraj University. Established in 1990, to gratify the long-felt educational need of the women of Rajapalaiyam and neighboring community. It is administered by “Sri Rao Bahadur A.K.D.Dharma Raja Education Charity Trust, Rajapalaiyam” — one of the oldest pioneer Educational Charity Trusts in Virudhunagar District established in 1932. Our college campus is located amidst the green serenity of the Western Ghats, at Shenbagathoppu Road, Rajapalaiyam.
+      </p>
+    </div>
+
+    <!-- News & Events -->
+    <div class="col-lg-5">
+      <div class="news-card shadow-sm">
+        <div class="news-header">
+          <h6 style="background-color: #003366; color: #dbe9f2; padding: 30px; text-align: center;"><span>📰</span> News & Events</h6>
+        </div>
+        <div class="news-list" id="news-list">
+          <div class="news-item">
+            <small>📅 29-07-2025</small>
+            <a href="orientation.pdf">Orientation Programme for Freshers</a>
+          </div>
+          <div class="news-item">
+            <small>📅 22-07-2025</small>
+            <a href="culturalfest.pdf">Interdepartmental Cultural Fest 2025</a>
+          </div>
+          <div class="news-item">
+            <small>📅 15-06-2025</small>
+            <a href="science_expo.pdf">State Level Science Expo Winner – Dept of Physics</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats-section">
+  <div class="container">
+    <div class="row text-center gy-3">
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h2 class="counter" data-target="674">0</h2>
+          <p>Students</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h2 class="counter" data-target="52">0</h2>
+          <p>Faculty Members</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h2 class="counter" data-target="8">0</h2>
+          <p>UG Programmes</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-box">
+          <h2 class="counter" data-target="6">0</h2>
+          <p>PG Programmes</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer text-white mt-5 pt-4" style="background-color: #004080;">
+
+  <!-- 🔶 Yellow Info Bar -->
+  <div class="container-fluid px-5 py-4" style="background-color: #f5c518;">
+    <div class="row text-dark align-items-start">
+
+      <!-- 📍 Reach Us -->
+      <div class="col-md-3 mb-3 d-flex flex-column">
+        <h5 class="mb-3"><i class="fas fa-map-marker-alt me-2"></i>Reach Us</h5>
+        <div class="map-container" title="Click image to open Google Maps">
+          <img src="maps.png" alt="College Location Map" id="mapImage" />
+          <div class="map-zoom-icons" aria-hidden="true">
+            <span id="zoomInBtn" title="Zoom In">+</span>
+            <span id="zoomOutBtn" title="Zoom Out">−</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 📞 Call Us -->
+      <div class="col-md-3 mb-3 d-flex flex-column">
+        <h5 class="mb-3"><i class="fas fa-phone-alt me-2"></i>Call Us</h5>
+        <p class="mb-0">
+          Office : <a href="tel:+914563221717" class="text-dark text-decoration-none">+91 - 4563 221717</a><br>
+          Admission : <a href="tel:+914563221717" class="text-dark text-decoration-none">+91 - 4563 221717</a><br>
+          Hostel : <a href="tel:+914563221717" class="text-dark text-decoration-none">+91 - 4563 221717</a><br>
+          WhatsApp : <a href="https://wa.me/914563221717" target="_blank" class="text-dark text-decoration-none">+91 - 4563 221717</a>
+        </p>
+      </div>
+
+      <!-- 📧 Email Us -->
+      <div class="col-md-3 mb-3 d-flex flex-column">
+        <h5 class="mb-3"><i class="fas fa-envelope me-2"></i>Email Us</h5>
+        <p class="mb-0">
+          Enquiry : <a href="mailto:akddr@yahoo.in" class="text-dark text-decoration-none">akddr@yahoo.in</a><br>
+          Admission : <a href="mailto:info@akddrect.co.in" class="text-dark text-decoration-none">info@akddrect.co.in</a><br>
+          Hostel : <a href="mailto:principal@akddrect.co.in" class="text-dark text-decoration-none">principal@akddrect.co.in</a>
+        </p>
+      </div>
+
+      <!-- 🔗 Quick Links -->
+      <div class="col-md-3 mb-3 d-flex flex-column">
+        <h5 class="mb-3"><i class="fas fa-link me-2"></i>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-dark text-decoration-none">🏠 Home</a></li>
+          <li><a href="about.html" class="text-dark text-decoration-none">ℹ️ About Us</a></li>
+          <li><a href="courses.html" class="text-dark text-decoration-none">🎓 Courses</a></li>
+          <li><a href="admissions.html" class="text-dark text-decoration-none">📝 Admissions</a></li>
+          <li><a href="contact.html" class="text-dark text-decoration-none">📩 Contact Us</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 🔷 Social Media & Copyright -->
+  <div class="text-center py-3 text-white" style="background-color: #003366;">
+    <div class="mb-2">
+      <a href="https://facebook.com/" target="_blank" class="text-white me-4 fs-5" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="https://instagram.com/akddrcollege" target="_blank" class="text-white me-4 fs-5" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://youtube.com/" target="_blank" class="text-white me-4 fs-5" aria-label="YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+    </div>
+    &copy; 2025 <strong>A.K.D. Dharma Raja Women's College - Rajapalayam</strong>. All rights reserved.
+  </div>
+
+</footer>
+
+<script>
+  const mapImage = document.getElementById('mapImage');
+  const zoomInBtn = document.getElementById('zoomInBtn');
+  const zoomOutBtn = document.getElementById('zoomOutBtn');
+
+  let currentScale = 1;
+  const scaleStep = 0.2;
+  const minScale = 1;
+  const maxScale = 3;
+
+  zoomInBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (currentScale < maxScale) {
+      currentScale += scaleStep;
+      if (currentScale > maxScale) currentScale = maxScale;
+      mapImage.style.transform = `scale(${currentScale})`;
+    }
+  });
+
+  zoomOutBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (currentScale > minScale) {
+      currentScale -= scaleStep;
+      if (currentScale < minScale) currentScale = minScale;
+      mapImage.style.transform = `scale(${currentScale})`;
+    }
+  });
+
+  mapImage.addEventListener('click', () => {
+    window.open('https://maps.google.com/?q=160/3, Shenbaga Thoppu Road, Rajapalayam, Tamilnadu', '_blank', 'noopener');
+  });
+
+
+document.addEventListener("DOMContentLoaded", () => {
+  const counters = document.querySelectorAll('.counter');
+
+  counters.forEach(counter => {
+    counter.innerText = '0';
+
+    const updateCounter = () => {
+      const target = +counter.getAttribute('data-target');
+      const current = +counter.innerText;
+      const increment = target / 100; // speed control
+
+      if (current < target) {
+        counter.innerText = `${Math.ceil(current + increment)}`;
+        setTimeout(updateCounter, 20); // adjust speed
+      } else {
+        counter.innerText = target; // ensure exact end value
+      }
+    };
+
+    updateCounter();
+  });
+});
+
+
+  // Auto-scroll news list
+  const container = document.querySelector('.news-container');
+  let scrollAmount = 0;
+  setInterval(() => {
+    scrollAmount += 1;
+    if (scrollAmount >= container.scrollHeight - container.clientHeight) {
+      scrollAmount = 0;
+    }
+    container.scrollTop = scrollAmount;
+  }, 50);
+
+  function siteSearch() {
+    const query = document.getElementById("siteSearchInput").value.trim().toLowerCase();
+
+    // Map of search keywords to page URLs
+    const pages = {
+      "home":"/index.html",
+      "about": "/about.html",
+      "contact": "/contact.html",
+      "news": "/news.html",
+      "events": "/events.html",
+      "grievance": "/grievance.html"
+    };
+
+    if (pages[query]) {
+      window.location.href = pages[query]; // Redirect to matched page
+    } else {
+      alert("No matching page found for: " + query);
+    }
+    return false; // Prevent form default submit
+  }
+
+</script>
+
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Small JS: counters -->
+  <script>
+    // Simple counter animation when in view
+    function animateCounters() {
+      const counters = document.querySelectorAll('.counter');
+      const speed = 120; // smaller = faster
+      counters.forEach(counter => {
+        const update = () => {
+          const target = +counter.getAttribute('data-target');
+          const value = +counter.innerText;
+          const increment = Math.ceil(target / speed);
+          if (value < target) {
+            counter.innerText = value + increment;
+            setTimeout(update, 20);
+          } else {
+            counter.innerText = target;
+          }
+        };
+        update();
+      });
+    }
+
+    // Run counters when stats section enters viewport
+    const statsSection = document.querySelector('.stats-section');
+    let countersStarted = false;
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !countersStarted) {
+          countersStarted = true;
+          animateCounters();
+        }
+      });
+    }, { threshold: 0.4 });
+    if (statsSection) obs.observe(statsSection);
+  </script>
+</body>
+</html>  
